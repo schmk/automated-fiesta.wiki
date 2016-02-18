@@ -1,4 +1,4 @@
-![unnamed.png](https://bitbucket.org/repo/ebXdnK/images/33201160-unnamed.png)
+![unnamed.png]()
 
 #### Пояснение
 Представлена схема сервиса, предоставляющего хостинг блогов.
